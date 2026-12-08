@@ -1,0 +1,6 @@
+# For shared hosting (e.g. Hostinger) where the project root is the web root:
+# send every request into public/ so .env, vendor/ and storage/ are never served.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
